@@ -58,7 +58,8 @@ The test workflow exercises:
 - `check-latest` input
 - zizmor workflow security scanning
 
-Add a test step or job when introducing new inputs, outputs, or install behaviors.
+Every new input, output, or install behavior must add a test step or
+job. Update `README.md` in the same pull request.
 
 ## PR Process
 
